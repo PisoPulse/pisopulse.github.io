@@ -14,6 +14,17 @@ describe("PisoPulse website", () => {
     expect(within(navigation).getByRole("link", { name: "Downloads" })).toHaveAttribute("href", "#downloads");
   });
 
+  it("offers the Connect preview and a disabled installer placeholder", () => {
+    render(<App />);
+    const region = screen.getByRole("region", { name: /meet pisopulse connect/i });
+    expect(within(region).getByRole("button", { name: /download installer.*coming soon/i })).toBeDisabled();
+    expect(within(region).getByText("Local workstation services")).toBeInTheDocument();
+    expect(within(region).getByText("JCOM listener")).toBeInTheDocument();
+    expect(within(region).getByText("00:24:15")).toBeInTheDocument();
+    expect(within(region).getByText("My workstations")).toBeInTheDocument();
+    expect(within(region).getByRole("link", { name: /explore centralized/i })).toHaveAttribute("href", "#features");
+  });
+
   it("opens and closes the mobile navigation accessibly", () => {
     render(<App />);
     const button = screen.getByRole("button", { name: "Open navigation" });
@@ -32,13 +43,13 @@ describe("PisoPulse website", () => {
     internalLinks.forEach((link) => expect(ids.has(decodeURIComponent(link.hash.slice(1)))).toBe(true));
   });
 
-  it("shows pending prices rather than invented amounts or workstation promises", () => {
+  it("shows the confirmed free limit and pending licensed prices", () => {
     render(<App />);
 
     expect(productConfig.pricing.status).toBe("Pricing Coming Soon");
     expect(screen.getByText("Pricing Coming Soon")).toBeInTheDocument();
-    expect(screen.getByText(/workstation limit to be confirmed/i)).toBeInTheDocument();
-    expect(screen.queryByText(/\$\s?\d|₱\s?\d/)).not.toBeInTheDocument();
+    expect(screen.getAllByText(/up to 5 workstations/i).length).toBeGreaterThan(0);
+    expect(within(screen.getByRole("region", { name: /plans built for your shop/i })).queryByText(/\$\s?\d|₱\s?\d/)).not.toBeInTheDocument();
   });
 
   it("provides accessible expandable FAQs and screenshot placeholders", () => {

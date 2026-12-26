@@ -8,15 +8,15 @@ export function PricingSection() {
         <div className="section-heading section-heading-center">
           <p className="eyebrow">Straight answers, no guesswork</p>
           <h2 id="pricing-title">Plans built for <span>your shop.</span></h2>
-          <p>Edition limits, license terms, and final prices are being confirmed. We’ll publish them when the product details are ready.</p>
+          <p>Other edition limits, license terms, and final prices are being confirmed. We’ll publish them when the product details are ready.</p>
         </div>
         <div className="pricing-grid">
           <article className="pricing-card">
-            <div className="pricing-card-top"><span className="pricing-icon"><Check size={20} /></span><span className="status-badge">Details pending</span></div>
+            <div className="pricing-card-top"><span className="pricing-icon"><Check size={20} /></span><span className="status-badge">Up to 5 workstations</span></div>
             <h3>Free Edition</h3>
-            <p className="pricing-summary">A starting point for shops exploring PisoPulse.</p>
-            <p className="pricing-amount">Coming soon</p>
-            <ul><li><CircleHelp size={16} /> Included workstation limit to be confirmed</li><li><CircleHelp size={16} /> Included capabilities to be confirmed</li><li><CircleHelp size={16} /> Coinslot support depends on the final free build</li></ul>
+            <p className="pricing-summary">Centralized management for shops with up to five workstations.</p>
+            <p className="pricing-amount">Free</p>
+            <ul><li><Check size={16} /> Up to 5 workstations</li><li><CircleHelp size={16} /> Included capabilities to be confirmed</li><li><CircleHelp size={16} /> Coinslot support depends on the final free build</li></ul>
             <a className="button button-outline" href="#support">Ask about availability</a>
           </article>
           <article className="pricing-card pricing-card-featured">

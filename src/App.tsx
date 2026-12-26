@@ -3,6 +3,7 @@ import { HeroSection } from "./components/HeroSection";
 import { CoinslotDemo } from "./components/CoinslotDemo";
 import { ScreenshotGallery } from "./components/ScreenshotGallery";
 import { SiteFooter } from "./components/SiteFooter";
+import { ConnectSection } from "./sections/ConnectSection";
 import { DownloadsSection } from "./sections/DownloadsSection";
 import { FAQSection } from "./sections/FAQSection";
 import { FeaturesSection } from "./sections/FeaturesSection";
@@ -19,6 +20,7 @@ export default function App() {
       <main className="min-h-screen" id="main-content">
         <HeroSection />
         <FeaturesSection />
+        <ConnectSection />
         <HowItWorks />
         <CoinslotDemo />
         <ScreenshotGallery />

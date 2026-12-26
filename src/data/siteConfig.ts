@@ -13,7 +13,7 @@ export const productConfig = {
   },
   pricing: {
     status: "Pricing Coming Soon",
-    freeEdition: "Edition details and workstation limits are being confirmed.",
+    freeEdition: "Free centralized edition for up to 5 workstations; other edition details are being confirmed.",
     licensedEdition: "Licensing options and included capabilities will be published with verified product details.",
     currency: "PHP",
   },
@@ -123,12 +123,12 @@ export const faqItems = [
   {
     question: "How many computers can I connect?",
     answer:
-      "Workstation limits depend on the edition and license. Final limits will be published with the pricing and licensing details.",
+      "The free centralized edition supports up to 5 workstations. Other edition limits and licensing details are being confirmed.",
   },
   {
     question: "Is PisoPulse free?",
     answer:
-      "Edition availability and included features are still being confirmed. Pricing information will be published when finalized.",
+      "PisoPulse Centralized is free for up to 5 workstations. Other edition prices and licensing details are being confirmed.",
   },
   {
     question: "Does PisoPulse include VIP membership or rewards?",

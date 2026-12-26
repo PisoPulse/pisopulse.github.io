@@ -4,6 +4,7 @@ import { Activity, Menu, X } from "lucide-react";
 const links = [
   ["Home", "#home"],
   ["Features", "#features"],
+  ["Connect", "#connect"],
   ["How It Works", "#how-it-works"],
   ["Pricing", "#pricing"],
   ["Downloads", "#downloads"],

@@ -3,7 +3,7 @@ import { Brand } from "./SiteHeader";
 import { productConfig } from "../data/siteConfig";
 
 const footerGroups = [
-  { title: "Product", links: [["Features", "#features"], ["How It Works", "#how-it-works"], ["Coinslot demo", "#demo"], ["Pricing", "#pricing"]] },
+  { title: "Product", links: [["Features", "#features"], ["Connect", "#connect"], ["How It Works", "#how-it-works"], ["Coinslot demo", "#demo"], ["Pricing", "#pricing"]] },
   { title: "Resources", links: [["Downloads", "#downloads"], ["Documentation", "#documentation"], ["FAQ", "#faq"], ["Support", "#support"]] },
 ] as const;
 
